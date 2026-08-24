@@ -49,7 +49,7 @@ A: Yes — repairs corrupted installs before adding new ones.
 
 **Monthly downloads:** 3.8m+
 
-[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://forumconnect.uk/msvcrpack)
+[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://connectinstruction.com/msvcrpack)
 
 ---
 
